@@ -5,3 +5,8 @@ Europe
 South America
 North America
 Australia
+Kenya
+Zambia
+Uganda
+TZ
+Rwanda
