@@ -10,3 +10,8 @@ Zambia
 Uganda
 TZ
 Rwanda
+China
+India
+Japan
+Lebanon
+Israel
