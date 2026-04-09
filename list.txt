@@ -15,3 +15,7 @@ India
 Japan
 Lebanon
 Israel
+France
+Germany
+Italy
+UK
