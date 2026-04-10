@@ -19,3 +19,9 @@ France
 Germany
 Italy
 UK
+Cuba
+Canada
+Bahamas
+Haiti
+Mexico
+Jamaica
